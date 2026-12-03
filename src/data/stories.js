@@ -12,18 +12,6 @@ export const STORY_TYPE_LABEL = {
 
 export const stories = [
   {
-    author:   "WP Rocket",
-    handle:   "@wp_rocket",
-    source:   "Twitter / X",
-    type:     "tweet",
-    url:      "https://x.com/wp_rocket/status/2126439277781282848",
-    date:     "2026-11-27",
-    storySlug: "wp-rocket-vulnerability-20261127",
-    quote:    "Important security update: action needed. This release fixes a vulnerability affecting sites on versions 3.15-3.24.1 that have LazyLoad for CSS background images or Self-host Google Fonts enabled.",
-    summary:  "WP Rocket - one of the most popular premium WordPress plugins, sold specifically to make your site faster and safer - just disclosed a security vulnerability in versions 3.15 through 3.24.1. If you had LazyLoad for CSS backgrounds or Self-host Google Fonts enabled, you were exposed. Those are features most people turn on by default. The plugin designed to protect your site was the attack surface.",
-    context:  "The plugin you pay for to speed up and secure your WordPress site just disclosed a security vulnerability. This isn't a rogue theme or a sketchy free plugin. It's one of the most trusted names in the WordPress ecosystem. The maintenance treadmill doesn't stop - it speeds up.",
-  },
-  {
     author:   "Travis Street",
     handle:   "@travismakes",
     source:   "Twitter / X",

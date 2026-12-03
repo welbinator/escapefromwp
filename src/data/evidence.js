@@ -9,6 +9,15 @@
 // }
 export const evidence = [
   {
+    title: "WP Rocket Security Vulnerability: The Plugin That Protects You Becomes the Risk",
+    url: "https://x.com/wp_rocket/status/2126439277781282848",
+    source: "@wp_rocket (WP Rocket official)",
+    type: "tweet",
+    date: "2026-11-27",
+    summary: "WP Rocket - one of the most popular premium WordPress plugins, sold to make your site faster and safer - disclosed a security vulnerability affecting versions 3.15 through 3.24.1. LazyLoad for CSS backgrounds and Self-host Google Fonts were the attack surface. Those are default-on features. The plugin you pay for to protect your site is the one that exposed it.",
+    slug: "wp-rocket-security-vulnerability-20261127",
+  },
+  {
     title: "CVE-2026-123751: WP Duplicate Plugin — Unauthenticated RCE, CVSS 10.0, Actively Exploited",
     url: "https://x.com/3kept1c/status/2119821173932351663",
     source: "@3kept1c (security researcher)",
