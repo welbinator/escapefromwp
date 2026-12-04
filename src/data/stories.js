@@ -12,6 +12,18 @@ export const STORY_TYPE_LABEL = {
 
 export const stories = [
   {
+    author:   "Kevin Geary",
+    handle:   "@thekevingeary",
+    source:   "Twitter / X",
+    type:     "blog",
+    url:      "https://geary.co/blog/rebuilt-on-etch-studio/",
+    date:     "2026-12-04",
+    storySlug: "kevin-geary-rebuilt-off-wordpress-20261204",
+    quote:    "My personal site is no longer on WordPress. And this is honestly a change that feels really good.",
+    summary:  "Kevin Geary is a prominent WordPress developer, educator, and the founder of EtchWP - a visual development environment for WordPress used by thousands of agencies. He has built more WordPress sites than he can count and built one of the most-watched WordPress development courses on YouTube. He just moved his own personal site off WordPress. His reasoning is straightforward: a blog and contact form do not need a database, a forms plugin, an image optimization plugin, and an ongoing stream of security updates. He cites $1,260 to $4,740 per year in total WordPress maintenance costs for a typical small-business site, and 11,334 vulnerabilities logged in the WordPress ecosystem in 2025 alone. He is not abandoning WordPress for client work. He is just applying his own advice: match the platform to the job. For a publication, WordPress is the wrong tool.",
+    context:  "When a WordPress educator with hundreds of thousands of followers moves his own site off the platform, that is worth noting. Kevin is not anti-WordPress - he still builds and sells WordPress tools. He simply looked at what his personal site actually needed and decided the maintenance overhead was no longer justified.",
+  },
+  {
     author:   "Travis Street",
     handle:   "@travismakes",
     source:   "Twitter / X",
