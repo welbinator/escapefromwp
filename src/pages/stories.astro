@@ -341,8 +341,15 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
     });
 
     document.querySelectorAll("[data-story]").forEach(el => {
+      let touchStartY = 0;
+      let touchMoved = false;
+      el.addEventListener("touchstart", e => {
+        touchStartY = e.touches[0].clientY;
+        touchMoved = false;
+      }, { passive: true });
+      el.addEventListener("touchmove", () => { touchMoved = true; }, { passive: true });
       const open = (e) => {
-        if (e && e.type === "touchend") e.preventDefault();
+        if (touchMoved) return; // scroll gesture — ignore
         const slug = el.dataset.slug;
         const url  = el.dataset.url;
         try {
@@ -363,7 +370,6 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
         }
       };
       el.addEventListener("click", open);
-      el.addEventListener("touchend", open);
       el.addEventListener("keydown", e => {
         if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(e); }
       });

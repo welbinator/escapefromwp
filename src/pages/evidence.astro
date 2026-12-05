@@ -349,15 +349,21 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && overlay.classList.contains("open")) closeModal(); });
 
     function wireCard(el) {
-      const open = () => openModal({
-        type:    el.dataset.type,
-        date:    el.dataset.date,
-        title:   el.dataset.title,
-        source:  el.dataset.source,
-        summary: el.dataset.summary,
-        url:     el.dataset.url,
-        slug:    el.dataset.slug,
-      });
+      let touchMoved = false;
+      el.addEventListener("touchstart", () => { touchMoved = false; }, { passive: true });
+      el.addEventListener("touchmove", () => { touchMoved = true; }, { passive: true });
+      const open = () => {
+        if (touchMoved) return;
+        openModal({
+          type:    el.dataset.type,
+          date:    el.dataset.date,
+          title:   el.dataset.title,
+          source:  el.dataset.source,
+          summary: el.dataset.summary,
+          url:     el.dataset.url,
+          slug:    el.dataset.slug,
+        });
+      };
       el.addEventListener("click", open);
       el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
     }
