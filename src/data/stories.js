@@ -12,6 +12,18 @@ export const STORY_TYPE_LABEL = {
 
 export const stories = [
   {
+    author:   "Joost de Valk",
+    handle:   "@jdevalk",
+    source:   "joost.blog",
+    type:     "blog",
+    url:      "https://joost.blog/share-of-new/",
+    date:     "2026-12-02",
+    storySlug: "joost-share-of-new-20261202",
+    quote:    "Of all the sites that were new in the HTTP Archive this November, 22% run WordPress. A year ago that was 31%. More than six in ten new sites now have no CMS at all.",
+    summary:  "Joost de Valk - founder of Yoast SEO and one of the most cited analysts in the WordPress ecosystem - ran the numbers on HTTP Archive data for November 2026. WordPress's total market share dropped from 35% to 31%, which looks bad enough. But the more revealing metric is share of new sites: the platforms people are actually choosing today. On that measure, WordPress fell from 31% to 22% in a single year. More than six in ten new sites now have no CMS at all. The old market share number hides how fast things are moving because it counts sites built years ago. The new-site number shows where builders are pointing.",
+    context:  "This is not a frustrated developer venting. Joost built his career on WordPress and his company still operates in that ecosystem. When he publishes data showing WordPress is losing new sites at this pace, it is worth paying attention to.",
+  },
+  {
     author:   "Kevin Geary",
     handle:   "@thekevingeary",
     source:   "Twitter / X",
