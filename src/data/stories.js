@@ -12,6 +12,18 @@ export const STORY_TYPE_LABEL = {
 
 export const stories = [
   {
+    author:   "Michal Barus",
+    handle:   "@webjuice_ie",
+    source:   "Twitter / X",
+    type:     "thread",
+    url:      "https://x.com/webjuice_ie/status/2135361211004752297",
+    date:     "2026-12-22",
+    storySlug: "webjuice_ie-20261222",
+    quote:    "killed wordpress after 16 years, now 58+ static astro sites run on cloudflare free ($0.00/mo) with one ai agent stack",
+    summary:  "Michal Barus ran WebJuice on WordPress for 16 years before switching his entire operation to static Astro sites on Cloudflare Pages. He now hosts 58+ client sites for $0 per month in platform fees, with no plugin updates, no security patches, and no wp-admin. His AI agent stack handles the busywork, and his rule for keeping it from breaking: nothing auto-posts, nothing deploys, and nothing merges without his approval. h/t @webjuice_ie",
+    context:  "16 years on WordPress. 58 sites. $0 in monthly hosting after the switch. Michal broke down his full agent stack, the exact workflow, every tool, and what he pays for each. One job per agent, one ticket board, one dashboard. Cross-model checks beat one mega-prompt trying to do everything. The human stays in the loop on every publish and every deploy.",
+  },
+  {
     author:   "Joost de Valk",
     handle:   "@jdevalk",
     source:   "joost.blog",
