@@ -9,6 +9,15 @@
 // }
 export const evidence = [
   {
+    title: "Essential Addons for Elementor: Unauthenticated SQL Injection, CVE-2026-151988",
+    url: "https://x.com/webjuice_ie/status/2136433274537021602",
+    source: "@webjuice_ie (Michal Barus, web agency owner)",
+    type: "tweet",
+    date: "2026-12-25",
+    summary: "Essential Addons for Elementor — one of the most-installed WordPress plugins, over 2 million active sites — shipped an unauthenticated SQL injection vulnerability in versions up to 6.8.12 (CVE-2026-151988). Unauthenticated means anyone on the internet can query your database. No login required. This is what a WordPress Saturday looks like.",
+    slug: "essential-addons-elementor-sql-injection-cve-2026-151988",
+  },
+  {
     title: "WP Rocket Security Vulnerability: The Plugin That Protects You Becomes the Risk",
     url: "https://x.com/wp_rocket/status/2126439277781282848",
     source: "@wp_rocket (WP Rocket official)",
